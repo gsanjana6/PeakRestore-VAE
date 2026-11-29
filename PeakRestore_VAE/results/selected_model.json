@@ -1,0 +1,6 @@
+{
+  "selected_variant": "peak_a4_p90",
+  "selection_rule": "min validation P95 high-load MAE among alpha>0",
+  "baseline": "baseline",
+  "validation_selection_metric_kw": 0.9414841265385563
+}
